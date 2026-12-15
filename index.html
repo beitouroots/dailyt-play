@@ -72,7 +72,7 @@
 <script>
   // Pass the traffic source through to the game (e.g. play.dailytgame.com/?src=tt), so the share report credits it.
   (function () {
-    var allowed = ['ig', 'yt', 'tt', 'share', 'reddit', 'answers', 'bar', 'email'];
+    var allowed = ['ig', 'yt', 'tt', 'threads', 'dles', 'twf', 'share', 'reddit', 'answers', 'bar', 'email'];
     var src = (new URLSearchParams(location.search).get('src') || '').toLowerCase();
     var tag = allowed.indexOf(src) >= 0 ? src : 'play';
     document.getElementById('play').href = 'https://www.dailytgame.com/?src=' + tag;
